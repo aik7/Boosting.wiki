@@ -13,7 +13,7 @@
 
 * Set your Gurobi license
 
-* If you have Gurobi Linux 9.1 version, run the following commands in the Boosting main directory after setting your GUROBI home directory `<gurobi_home_dir>`:
+* If you have Gurobi Linux 9.1 version, run the following commands in the Boosting main directory by setting your GUROBI home directory `<gurobi_home_dir>`:
   ```
   mkdir build ; cd build; cmake -DENABLE_GUROBI=true -DGUROBI_HOME=<gurobi_home_dir> .. ; make
   ```
