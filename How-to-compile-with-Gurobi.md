@@ -27,10 +27,9 @@ or
 setenv LD_LIBRARY_PATH ${GUROBI_HOME}/lib
 ```
 
-* Run the following command in the Boosting main directory after building Boosting along with PEBBL, RMA, and Coin-OR CLP by `sh scripts/build.sh`
-
+Then, run the following command in the Boosting main directory
 ```
-cd build; cmake -DENABLE_GUROBI=true .. ; make
+sh scripts/build.sh -g gurobi
 ```
 
 
