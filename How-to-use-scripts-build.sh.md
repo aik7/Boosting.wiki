@@ -16,6 +16,6 @@ sh scripts/build.sh -d true -g true  # compile Boosting with PEBBL, RMA, CLP, an
 
 * CLP is no longer installed if it already exists in the `external` directory.
 * Gurobi is no longer downloaded if it already exists in the `external` directory or you set `GUROBI_HOME` in the `.bashrc` file.
-* The release or debug mode does not apply to CLP and Gurobi
+* The release or debug mode does not apply to the CLP and Gurobi packages.
 
 * For the current implementation, you always have to have CLP, and Gurobi can be an optional.
